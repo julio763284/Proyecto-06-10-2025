@@ -1,19 +1,32 @@
+import 'package:bloc/bloc.dart';
 import 'package:flutter/material.dart';
+import 'package:formulario/presentacion/Login/Login/Login.dart';
 
 void main(){
-  runApp(Myapp());
+  runApp(app());
 }
 
-
-class Myapp extends StatelessWidget {
-  const Myapp({super.key});
+class app extends StatelessWidget {
+  const app({super.key});
 
   @override
   Widget build(BuildContext context) {
     return MaterialApp(
       home: Scaffold(
-        appBar: AppBar(leading: Icon(Icons.local_police), title: Text("POLICIA NACIONAL"),),
+        body: Login(),
       ),
-    );
+      );
   }
 }
+
+
+
+
+
+
+
+
+
+
+
+
